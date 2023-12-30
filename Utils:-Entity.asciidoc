@@ -1,0 +1,29 @@
+## **Entity:gebLib_IsPerson()**
+Checks if entity is NPC, Player or a NextBot. 
+
+Example:
+
+    for k, v in ents.Pairs() do
+       if !v:gebLib_IsPerson() then continue end
+       v:TakeDamage( 100 )
+    end
+
+Deals damage to all NPCs, Players and NextBots
+
+## **Entity:gebLib_Alive()**
+Checks if entity is alive. Returns true if entity's health is > 0
+
+Example:
+
+    for k, v in ents.Pairs() do
+       if !v:gebLib_Alive() then continue end
+       v:TakeDamage( 99999999999999999999999 )
+    end
+
+Deals damage to all entities that are alive
+
+## **Entity:gebLib_GetBoneHitBox( bone )**
+Returns bounds of bone's hitbox. Input argument can be string, or a number
+
+
+
