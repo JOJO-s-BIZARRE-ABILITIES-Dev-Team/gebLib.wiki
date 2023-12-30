@@ -1,1 +1,1 @@
-n
+## [Utilities](https://github.com/JOJO-s-BIZARRE-ABILITIES-Dev-Team/gebLib/wiki/Utilities)
