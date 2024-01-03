@@ -50,12 +50,9 @@ Resumes player's current animation in the chosen slot with a given playback rate
 
 > number PlaybackRate - Playback rate of the animation
 
-## **Entity:gebLib_ResumeAction() [SHARED]**
+## **Entity:gebLib_ResumeAction( playback ) [SHARED]**
 Resumes player's current action with a given playback rate.
 ### Arguments
 > number PlaybackRate - Playback rate of the animation
-
-
-
 
 
