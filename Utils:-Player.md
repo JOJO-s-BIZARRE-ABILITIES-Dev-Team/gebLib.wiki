@@ -9,5 +9,19 @@ Sends a chat message to a player. Uses [chat.AddText](https://wiki.facepunch.com
 
 > any - Any other type, such as Entity will be converted to string and added as text.
 
+## **Entity:gebLib_PlaySequence( slot, sequence, cycle, autoKill ) [SHARED]**
+Plays a sequence (animation) on a player. Doesn't support playback rate  
+### Arguments
+> number Slot - Gesture Slot of the sequence. Check [GESTURE_SLOT](https://wiki.facepunch.com/gmod/Enums/GESTURE_SLOT)
+
+> any Sequence - Sequence. Can be a number or a string
+
+> number Cycle - Cycle of the animation
+
+> bool AutoKill - Stop the animation after it's ended. Set to false if you need the animation to be looped ( sequence needs to have "loop" enabled in qc )
+
+ 
+
+
 
 
