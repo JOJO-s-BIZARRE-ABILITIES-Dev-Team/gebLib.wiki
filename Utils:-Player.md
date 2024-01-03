@@ -27,6 +27,11 @@ Plays an action (animation) on a player. Supports playback rate, but doesn't sup
 
 > number PlaybackRate - Playback rate of the animation
 
+## **Entity:gebLib_StopAnim( slot ) [SHARED]**
+Stops player's current animation.
+### Arguments
+> number Slot - Gesture Slot of the sequence. Check [GESTURE_SLOT](https://wiki.facepunch.com/gmod/Enums/GESTURE_SLOT)
+
 
 
 
