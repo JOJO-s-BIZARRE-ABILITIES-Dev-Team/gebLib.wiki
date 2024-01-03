@@ -20,7 +20,12 @@ Plays a sequence (animation) on a player. Doesn't support playback rate
 
 > bool AutoKill - Stop the animation after it's ended. Set to false if you need the animation to be looped ( sequence needs to have "loop" enabled in qc )
 
- 
+## **Entity:gebLib_PlayAction( sequence, playback ) [SHARED]**
+Plays an action (animation) on a player. Supports playback rate, but doesn't support cycles and loops.
+### Arguments
+> any Sequence - Sequence. Can be a number or a string
+
+> number PlaybackRate - Playback rate of the animation
 
 
 
