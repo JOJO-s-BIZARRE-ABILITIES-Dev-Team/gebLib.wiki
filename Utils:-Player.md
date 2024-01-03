@@ -43,13 +43,17 @@ Pauses player's current animation in the chosen slot.
 ## **Entity:gebLib_PauseAction() [SHARED]**
 Pauses player's current action.
 
-## **Entity:gebLib_ResumeAnim( slot ) [SHARED]**
+## **Entity:gebLib_ResumeAnim( slot, playback ) [SHARED]**
 Resumes player's current animation in the chosen slot with a given playback rate.
 ### Arguments
 > number Slot - Gesture Slot of the sequence. Check [GESTURE_SLOT](https://wiki.facepunch.com/gmod/Enums/GESTURE_SLOT)
 
 > number PlaybackRate - Playback rate of the animation
 
+## **Entity:gebLib_ResumeAction() [SHARED]**
+Resumes player's current action with a given playback rate.
+### Arguments
+> number PlaybackRate - Playback rate of the animation
 
 
 
