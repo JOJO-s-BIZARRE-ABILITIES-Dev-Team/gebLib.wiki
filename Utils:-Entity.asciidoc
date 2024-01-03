@@ -23,7 +23,12 @@ Example:
 Deals damage to all entities that are alive
 
 ## **Entity:gebLib_GetBoneHitBox( bone )**
-Returns bounds of bone's hitbox. Input argument can be string, or a number
+Returns bounds of bone's hitbox.
+----
+
+----
+
+
 
 
 
